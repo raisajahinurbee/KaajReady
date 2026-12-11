@@ -1,0 +1,6 @@
+{
+  "name": "KaajReady BD",
+  "description": "From Graduate to Workplace-Ready — Workplace readiness, career confidence lab, micro-internships, and evidence-based talent discovery for Bangladesh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

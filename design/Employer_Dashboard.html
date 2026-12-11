@@ -1,0 +1,392 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Employer Dashboard — Recruit Beyond the CV | KaajReady BD</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="532f1311a10ea8f9===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'midnight-navy': '#101827',
+        'teal': '#18C6B3',
+        'on-teal': '#101827',
+        'lime': '#C8F36A',
+        'on-lime': '#101827',
+        'off-white': '#F7F8FA',
+        'primary': '#101827',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#DBE2F8',
+        'on-primary-container': '#101827',
+        'secondary': '#006B60',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#B4FFF1',
+        'on-secondary-container': '#00201C',
+        'tertiary': '#4C6700',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#D7FF81',
+        'on-tertiary-container': '#141F00',
+        'surface': '#F7F8FA',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F0F0F7',
+        'surface-container': '#E2E2E9',
+        'surface-container-high': '#DBE2F8',
+        'on-surface': '#101827',
+        'on-surface-variant': '#45474C',
+        'outline': '#76777D',
+        'outline-variant': '#C6C6CD',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#410002',
+        'success': '#006B60',
+        'on-success': '#FFFFFF',
+        'warning': '#855300',
+        'on-warning': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '80px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Manrope"', 'sans-serif'],
+        'headline': ['"Manrope"', 'sans-serif'],
+        'title': ['"Manrope"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-1.2px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.6px', fontWeight: '800' }],
+        'display-md': ['44px', { lineHeight: '50px', letterSpacing: '-0.8px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.6px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '450ms',
+        'progress-fill': '700ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'progress-fill': '100ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.16, 1, 0.3, 1)',
+        'progress-fill': 'cubic-bezier(0.22, 1, 0.36, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Manrope:wght@600;700;800&amp;family=Source+Code+Pro:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Shared Header -->
+    <header class="sticky top-0 z-40 bg-surface-container-lowest border-b border-outline-variant">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+        <a href="../home/Homepage.html" class="flex items-center gap-2.5 shrink-0">
+          <svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+            <rect width="32" height="32" rx="8" fill="#101827"></rect>
+            <path d="M9 16.5L13.5 21L23 11" stroke="#18C6B3" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path>
+            <circle cx="23" cy="11" r="2.5" fill="#C8F36A"></circle>
+          </svg>
+          <span class="font-headline text-title-lg text-on-surface tracking-tight">KaajReady BD</span>
+        </a>
+
+        <nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-6">
+          <a href="../home/Homepage.html" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface">Home</a>
+          <a href="../student-dashboard/StudentDashboard.html" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface">For Students</a>
+          <a href="../employer-dashboard/EmployerDashboard.html" class="font-label text-label-lg text-secondary border-b-2 border-teal py-1" aria-current="page">For Employers</a>
+          <a href="../university-dashboard/UniversityDashboard.html" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface">For Universities</a>
+          <a href="../opportunities/Opportunities.html" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface">Opportunities</a>
+          <a href="../how-it-works/HowItWorks.html" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface">How It Works</a>
+          <a href="../about/AboutContact.html" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface">About</a>
+        </nav>
+
+        <div class="flex items-center gap-3">
+          <button type="button" onclick="document.getElementById(&#39;post-modal&#39;).classList.remove(&#39;hidden&#39;)" class="hidden sm:inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded bg-primary text-on-primary font-label text-label-lg hover:bg-midnight-navy/90">
+            <span>Post Opportunity</span>
+          </button>
+          <button type="button" onclick="document.getElementById(&#39;mobile-nav&#39;).classList.toggle(&#39;hidden&#39;)" aria-label="Open navigation menu" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded bg-surface-container-lowest border border-outline-variant text-on-surface">
+            <span class="material-symbols-outlined" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+      <div id="mobile-nav" class="hidden lg:hidden bg-surface-container-lowest border-t border-outline-variant px-4 py-4">
+        <nav class="flex flex-col gap-3" aria-label="Mobile Navigation">
+          <a href="../home/Homepage.html" class="font-label text-label-lg text-on-surface-variant py-1.5">Home</a>
+          <a href="../student-dashboard/StudentDashboard.html" class="font-label text-label-lg text-on-surface-variant py-1.5">For Students</a>
+          <a href="../employer-dashboard/EmployerDashboard.html" class="font-label text-label-lg text-secondary py-1.5">For Employers</a>
+          <a href="../university-dashboard/UniversityDashboard.html" class="font-label text-label-lg text-on-surface-variant py-1.5">For Universities</a>
+          <a href="../opportunities/Opportunities.html" class="font-label text-label-lg text-on-surface-variant py-1.5">Opportunities</a>
+          <a href="../how-it-works/HowItWorks.html" class="font-label text-label-lg text-on-surface-variant py-1.5">How It Works</a>
+          <a href="../about/AboutContact.html" class="font-label text-label-lg text-on-surface-variant py-1.5">About</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1 py-8 lg:py-12">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col gap-8">
+
+        <!-- Employer Banner -->
+        <section class="bg-midnight-navy text-on-primary rounded-xl p-6 lg:p-8 flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+          <div class="max-w-2xl flex flex-col gap-2">
+            <div class="flex flex-wrap items-center gap-2.5">
+              <span class="px-2.5 py-0.5 rounded-full bg-lime text-on-lime font-label text-label-sm">Employer Workspace · Demo Data</span>
+              <span class="font-label text-label-sm text-teal">Evidence-First Hiring</span>
+            </div>
+            <h1 class="font-headline text-display-md-mobile lg:text-display-md text-on-primary">Recruit Beyond the CV.</h1>
+            <p class="font-body text-body-md text-primary-container">
+              Evaluate practical task outputs, communication scores, and workplace readiness alongside academic qualifications.
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-3">
+            <button type="button" onclick="document.getElementById(&#39;post-modal&#39;).classList.remove(&#39;hidden&#39;)" class="px-5 py-3 rounded bg-teal text-on-teal font-label text-label-lg hover:opacity-90">
+              Post Sample Internship / Project
+            </button>
+          </div>
+        </section>
+
+        <!-- Skill-Based Candidate Filters -->
+        <section class="bg-surface-container-lowest border border-outline-variant rounded-xl p-5 flex flex-col sm:flex-row flex-wrap items-start sm:items-center justify-between gap-4">
+          <div class="flex flex-wrap items-center gap-3">
+            <span class="font-label text-label-md text-on-surface flex items-center gap-1.5">
+              <span class="material-symbols-outlined text-secondary text-title-md" aria-hidden="true">filter_list</span>
+              Skill Filters:
+            </span>
+            <select id="emp-track-filter" onchange="filterCandidates()" class="rounded border-outline-variant bg-surface font-body text-body-sm text-on-surface">
+              <option value="all">All Career Tracks</option>
+              <option value="Digital Marketing">Digital Marketing</option>
+              <option value="Communication &amp; Support">Communication &amp; Support</option>
+              <option value="Workplace Readiness">Workplace Readiness</option>
+            </select>
+            <select id="emp-score-filter" onchange="filterCandidates()" class="rounded border-outline-variant bg-surface font-body text-body-sm text-on-surface">
+              <option value="0">Any Readiness Score</option>
+              <option value="85">85%+ Workplace-Ready</option>
+              <option value="90">90%+ Top Cohort</option>
+            </select>
+          </div>
+
+          <div class="flex items-center gap-2">
+            <span class="font-label text-label-md text-on-surface-variant">Shortlisted:</span>
+            <span id="shortlist-count" class="px-2.5 py-0.5 rounded-full bg-lime text-on-lime font-mono text-mono-md tabular-nums">1</span>
+          </div>
+        </section>
+
+        <!-- Candidate Discovery Grid -->
+        <section class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 items-stretch">
+
+          <!-- Candidate 1 -->
+          <article data-track="Communication &amp; Support" data-score="91" class="cand-card bg-surface-container-lowest border border-outline-variant rounded-lg p-6 flex flex-col justify-between gap-5">
+            <div class="flex flex-col gap-4">
+              <div class="flex items-start justify-between gap-3">
+                <div class="flex items-center gap-3">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrARnLpwGf3hpsp6mDrstv_P7s5CEGp3GQnJqQU19LWKGv3ZPqzVVZ_TFOwVuMePoWCaI7kCQFBTij0BGmuCtGi5N6geA2RS_iECs1TWBcEULh3CMMnfN2zRkSUWXr35okcvzPgEGuOHSVQhQYfo_lsyB8uQU3bi_a3MF6K9w_ndMDnUy3dHWjxlGhdUOwBy_geLJSb9xQ1wF30e1RNfjAcDlmVBbp29ZasT9EUgrRIaNhW71MaOGnczdfM6bgYpBA" alt="Nusrat Jahan demo candidate" class="w-12 h-12 rounded-full object-cover border border-outline-variant" data-stitch-original-src="66ba4bab235d708f===../../images/avatar_student_nusrat.jpg">
+                  <div>
+                    <h2 class="font-headline text-title-lg text-on-surface">Nusrat Jahan</h2>
+                    <p class="font-body text-body-sm text-on-surface-variant">English Lit. Graduate · Dhaka (Demo)</p>
+                  </div>
+                </div>
+                <span class="px-2.5 py-1 rounded-full bg-secondary-container text-on-secondary-container font-mono text-mono-md tabular-nums">91%</span>
+              </div>
+
+              <div class="p-3 rounded bg-surface-container-low flex flex-col gap-1">
+                <span class="font-label text-label-sm text-on-surface-variant">Track: Communication &amp; Support</span>
+                <span class="font-body text-body-sm text-on-surface">Evidence: 2 customer escalation briefs · 4.7/5 Interview Rubric</span>
+              </div>
+            </div>
+
+            <div class="pt-4 border-t border-outline-variant/60 flex items-center justify-between gap-2">
+              <button type="button" onclick="openCandidateModal(&#39;Nusrat Jahan (Demo)&#39;, &#39;91% Readiness · Communication &amp; Support&#39;, &#39;Completed 8/8 Workplace Readiness Academy modules, 2 simulated client escalation briefs, and scored 4.7/5 on structured mock interviews.&#39;)" class="font-label text-label-md text-secondary hover:underline">Inspect Portfolio</button>
+              <button type="button" onclick="toggleShortlist(this)" data-shortlisted="true" class="px-3.5 py-2 rounded bg-lime text-on-lime font-label text-label-md">Shortlisted</button>
+            </div>
+          </article>
+
+          <!-- Candidate 2 -->
+          <article data-track="Digital Marketing" data-score="84" class="cand-card bg-surface-container-lowest border border-outline-variant rounded-lg p-6 flex flex-col justify-between gap-5">
+            <div class="flex flex-col gap-4">
+              <div class="flex items-start justify-between gap-3">
+                <div class="flex items-center gap-3">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrDRbgRfC_g9UvES9WHh6cSwlwhaJgXGC3y43THFET7eh18kfxEU2ld-UflHlyJ9-4GrOaXkOGZte3M0zP6TC7O-sXJMMJ6gjEdBhquuKHLUkQGN6m4HjXS3VFgwFQmofSs7uOqZv3pfC1yLS_Rioj18cWq3LM8jhDRouKuH9Bj-kDNM7bZzvMXpSui_2z-b4CddCqQPpUOUJ048SGxdHThgPbHTQAGIg7Oyudb6vBGFYw5LRXfgs2xGJ5P1pHnx6Q" alt="Ariful Islam demo candidate" class="w-12 h-12 rounded-full object-cover border border-outline-variant" data-stitch-original-src="349aff9293dbf8eb===../../images/avatar_student_ariful.jpg">
+                  <div>
+                    <h2 class="font-headline text-title-lg text-on-surface">Ariful Islam</h2>
+                    <p class="font-body text-body-sm text-on-surface-variant">Final-Year BBA · Dhaka (Demo)</p>
+                  </div>
+                </div>
+                <span class="px-2.5 py-1 rounded-full bg-secondary-container text-on-secondary-container font-mono text-mono-md tabular-nums">84%</span>
+              </div>
+
+              <div class="p-3 rounded bg-surface-container-low flex flex-col gap-1">
+                <span class="font-label text-label-sm text-on-surface-variant">Track: Digital Marketing</span>
+                <span class="font-body text-body-sm text-on-surface">Evidence: FMCG launch brief (86%) · Email Etiquette (92%)</span>
+              </div>
+            </div>
+
+            <div class="pt-4 border-t border-outline-variant/60 flex items-center justify-between gap-2">
+              <button type="button" onclick="openCandidateModal(&#39;Ariful Islam (Demo)&#39;, &#39;84% Readiness · Digital Marketing&#39;, &#39;Delivered a 2-page Dhaka FMCG launch brief with KPI splits and scored 92% on professional stakeholder email writing.&#39;)" class="font-label text-label-md text-secondary hover:underline">Inspect Portfolio</button>
+              <button type="button" onclick="toggleShortlist(this)" data-shortlisted="false" class="px-3.5 py-2 rounded bg-primary text-on-primary font-label text-label-md">Shortlist</button>
+            </div>
+          </article>
+
+          <!-- Candidate 3 -->
+          <article data-track="Workplace Readiness" data-score="88" class="cand-card bg-surface-container-lowest border border-outline-variant rounded-lg p-6 flex flex-col justify-between gap-5">
+            <div class="flex flex-col gap-4">
+              <div class="flex items-start justify-between gap-3">
+                <div class="flex items-center gap-3">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrDjivQepyvfCWHtmJ7xbmzjKx7W-VIHUAW8naMjQLWjBknSMc0qvRF-o_Zxa1Gs0tOx8MOuBfpHTkyHqmvP-FCrrs0zQiw2QrSGYx-m47gLFv0836EVLeDCg8sewAuI3zYCiHNeDgX9lOLMB8vGPgkk12OIdE2iLQ5KH4TnXAd4O0bato_CLmrkJHzS2_Mprj5Tcq6FVT6slYZmHGGjmB3P5qbrB6Ybw0vSb1zpDMECHJ8dkklSnHIb5xrHQ3Foxw" alt="Tanvir Hasan demo candidate" class="w-12 h-12 rounded-full object-cover border border-outline-variant" data-stitch-original-src="54c35b2e7879a922===../../images/avatar_student_tanvir.jpg">
+                  <div>
+                    <h2 class="font-headline text-title-lg text-on-surface">Tanvir Hasan</h2>
+                    <p class="font-body text-body-sm text-on-surface-variant">CSE Graduate · Chattogram (Demo)</p>
+                  </div>
+                </div>
+                <span class="px-2.5 py-1 rounded-full bg-secondary-container text-on-secondary-container font-mono text-mono-md tabular-nums">88%</span>
+              </div>
+
+              <div class="p-3 rounded bg-surface-container-low flex flex-col gap-1">
+                <span class="font-label text-label-sm text-on-surface-variant">Track: Workplace Readiness</span>
+                <span class="font-body text-body-sm text-on-surface">Evidence: Operations SOP Sprint · 4.6/5 Team Handoff</span>
+              </div>
+            </div>
+
+            <div class="pt-4 border-t border-outline-variant/60 flex items-center justify-between gap-2">
+              <button type="button" onclick="openCandidateModal(&#39;Tanvir Hasan (Demo)&#39;, &#39;88% Readiness · Workplace Readiness&#39;, &#39;Structured a 12-step internal SOP handbook in a 3-week remote sprint and completed all 8 Academy modules.&#39;)" class="font-label text-label-md text-secondary hover:underline">Inspect Portfolio</button>
+              <button type="button" onclick="toggleShortlist(this)" data-shortlisted="false" class="px-3.5 py-2 rounded bg-primary text-on-primary font-label text-label-md">Shortlist</button>
+            </div>
+          </article>
+
+        </section>
+
+      </div>
+    </main>
+
+    <!-- Shared Footer -->
+    <footer class="bg-midnight-navy text-on-primary border-t border-outline-variant/20 mt-12">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+        <div>
+          <p class="font-headline text-title-md text-on-primary">KaajReady BD — Employer Dashboard</p>
+          <p class="font-body text-body-sm text-primary-container">Demo candidate profiles &amp; assessment evidence. No real hiring data is stored.</p>
+        </div>
+        <div class="flex flex-wrap gap-4 font-body text-body-sm text-primary-container">
+          <a href="../home/Homepage.html" class="hover:text-teal">Home</a>
+          <a href="../university-dashboard/UniversityDashboard.html" class="hover:text-teal">For Universities</a>
+          <a href="../about/AboutContact.html" class="hover:text-teal">About</a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Candidate Portfolio Modal -->
+  <div id="cand-modal" class="hidden fixed inset-0 z-50 bg-midnight-navy/70 flex items-center justify-center p-4" role="dialog" aria-modal="true">
+    <div class="bg-surface-container-lowest border border-outline-variant rounded-xl max-w-lg w-full p-6 flex flex-col gap-4">
+      <div class="flex items-start justify-between gap-3">
+        <div>
+          <span class="px-2.5 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label text-label-sm">Demo Portfolio Preview</span>
+          <h2 id="cand-modal-title" class="font-headline text-headline-sm text-on-surface mt-2"></h2>
+          <p id="cand-modal-meta" class="font-body text-body-sm text-secondary mt-0.5"></p>
+        </div>
+        <button type="button" onclick="document.getElementById(&#39;cand-modal&#39;).classList.add(&#39;hidden&#39;)" aria-label="Close" class="w-9 h-9 rounded border border-outline-variant flex items-center justify-center">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <p id="cand-modal-body" class="font-body text-body-md text-on-surface-variant"></p>
+      <div class="flex justify-end">
+        <button type="button" onclick="document.getElementById(&#39;cand-modal&#39;).classList.add(&#39;hidden&#39;)" class="px-4 py-2 rounded bg-primary text-on-primary font-label text-label-md">Done</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Post Opportunity Demo Modal -->
+  <div id="post-modal" class="hidden fixed inset-0 z-50 bg-midnight-navy/70 flex items-center justify-center p-4" role="dialog" aria-modal="true">
+    <div class="bg-surface-container-lowest border border-outline-variant rounded-xl max-w-lg w-full p-6 flex flex-col gap-4">
+      <div class="flex items-start justify-between gap-3">
+        <div>
+          <span class="px-2.5 py-0.5 rounded-full bg-lime text-on-lime font-label text-label-sm">Demo Posting Form</span>
+          <h2 class="font-headline text-headline-sm text-on-surface mt-2">Post an Internship or Micro-Project</h2>
+        </div>
+        <button type="button" onclick="document.getElementById(&#39;post-modal&#39;).classList.add(&#39;hidden&#39;)" aria-label="Close" class="w-9 h-9 rounded border border-outline-variant flex items-center justify-center">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <input type="text" placeholder="Role or project title (e.g., Junior Social Media Intern)" class="rounded border-outline-variant bg-surface font-body text-body-sm">
+      <select class="rounded border-outline-variant bg-surface font-body text-body-sm">
+        <option>Micro-Internship (2–4 Weeks)</option>
+        <option>Remote Internship</option>
+        <option>Entry-Level Role</option>
+      </select>
+      <p id="post-confirm" class="hidden font-body text-body-sm text-secondary">Demo preview saved locally. No live vacancy is published.</p>
+      <div class="flex justify-end gap-3">
+        <button type="button" onclick="document.getElementById(&#39;post-modal&#39;).classList.add(&#39;hidden&#39;)" class="px-4 py-2 rounded border border-outline-variant font-label text-label-md">Close</button>
+        <button type="button" onclick="document.getElementById(&#39;post-confirm&#39;).classList.remove(&#39;hidden&#39;)" class="px-4 py-2 rounded bg-teal text-on-teal font-label text-label-md">Preview Demo Post</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function filterCandidates() {
+      const track = document.getElementById('emp-track-filter').value;
+      const minScore = parseInt(document.getElementById('emp-score-filter').value, 10);
+      document.querySelectorAll('.cand-card').forEach(card => {
+        const match = (track === 'all' || card.dataset.track === track) && parseInt(card.dataset.score, 10) >= minScore;
+        card.classList.toggle('hidden', !match);
+      });
+    }
+    function toggleShortlist(btn) {
+      const active = btn.dataset.shortlisted === 'true';
+      btn.dataset.shortlisted = active ? 'false' : 'true';
+      btn.textContent = active ? 'Shortlist' : 'Shortlisted';
+      btn.className = active
+        ? 'px-3.5 py-2 rounded bg-primary text-on-primary font-label text-label-md'
+        : 'px-3.5 py-2 rounded bg-lime text-on-lime font-label text-label-md';
+      const count = document.querySelectorAll('[data-shortlisted="true"]').length;
+      document.getElementById('shortlist-count').textContent = count;
+    }
+    function openCandidateModal(title, meta, body) {
+      document.getElementById('cand-modal-title').textContent = title;
+      document.getElementById('cand-modal-meta').textContent = meta;
+      document.getElementById('cand-modal-body').textContent = body;
+      document.getElementById('cand-modal').classList.remove('hidden');
+    }
+  </script>
+
+
+</body></html>

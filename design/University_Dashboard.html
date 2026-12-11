@@ -1,0 +1,292 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>University Dashboard — KaajReady BD</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="532f1311a10ea8f9===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'midnight-navy': '#101827',
+        'teal': '#18C6B3',
+        'on-teal': '#101827',
+        'lime': '#C8F36A',
+        'on-lime': '#101827',
+        'off-white': '#F7F8FA',
+        'primary': '#101827',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#DBE2F8',
+        'on-primary-container': '#101827',
+        'secondary': '#006B60',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#B4FFF1',
+        'on-secondary-container': '#00201C',
+        'tertiary': '#4C6700',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#D7FF81',
+        'on-tertiary-container': '#141F00',
+        'surface': '#F7F8FA',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F0F0F7',
+        'surface-container': '#E2E2E9',
+        'surface-container-high': '#DBE2F8',
+        'on-surface': '#101827',
+        'on-surface-variant': '#45474C',
+        'outline': '#76777D',
+        'outline-variant': '#C6C6CD',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#410002',
+        'success': '#006B60',
+        'on-success': '#FFFFFF',
+        'warning': '#855300',
+        'on-warning': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '80px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Manrope"', 'sans-serif'],
+        'headline': ['"Manrope"', 'sans-serif'],
+        'title': ['"Manrope"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-1.2px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.6px', fontWeight: '800' }],
+        'display-md': ['44px', { lineHeight: '50px', letterSpacing: '-0.8px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.6px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '450ms',
+        'progress-fill': '700ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'progress-fill': '100ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.16, 1, 0.3, 1)',
+        'progress-fill': 'cubic-bezier(0.22, 1, 0.36, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Manrope:wght@600;700;800&amp;family=Source+Code+Pro:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Shared Header -->
+    <header class="sticky top-0 z-40 bg-surface-container-lowest border-b border-outline-variant">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+        <a href="../home/Homepage.html" class="flex items-center gap-2.5 shrink-0">
+          <svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+            <rect width="32" height="32" rx="8" fill="#101827"></rect>
+            <path d="M9 16.5L13.5 21L23 11" stroke="#18C6B3" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path>
+            <circle cx="23" cy="11" r="2.5" fill="#C8F36A"></circle>
+          </svg>
+          <span class="font-headline text-title-lg text-on-surface tracking-tight">KaajReady BD</span>
+        </a>
+
+        <nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-6">
+          <a href="../home/Homepage.html" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface">Home</a>
+          <a href="../student-dashboard/StudentDashboard.html" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface">For Students</a>
+          <a href="../employer-dashboard/EmployerDashboard.html" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface">For Employers</a>
+          <a href="../university-dashboard/UniversityDashboard.html" class="font-label text-label-lg text-secondary border-b-2 border-teal py-1" aria-current="page">For Universities</a>
+          <a href="../opportunities/Opportunities.html" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface">Opportunities</a>
+          <a href="../how-it-works/HowItWorks.html" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface">How It Works</a>
+          <a href="../about/AboutContact.html" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface">About</a>
+        </nav>
+
+        <div class="flex items-center gap-3">
+          <a href="../about/AboutContact.html" class="hidden sm:inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded bg-primary text-on-primary font-label text-label-lg hover:bg-midnight-navy/90">
+            <span>Partner With Us</span>
+          </a>
+          <button type="button" onclick="document.getElementById(&#39;mobile-nav&#39;).classList.toggle(&#39;hidden&#39;)" aria-label="Open navigation menu" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded bg-surface-container-lowest border border-outline-variant text-on-surface">
+            <span class="material-symbols-outlined" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+      <div id="mobile-nav" class="hidden lg:hidden bg-surface-container-lowest border-t border-outline-variant px-4 py-4">
+        <nav class="flex flex-col gap-3" aria-label="Mobile Navigation">
+          <a href="../home/Homepage.html" class="font-label text-label-lg text-on-surface-variant py-1.5">Home</a>
+          <a href="../student-dashboard/StudentDashboard.html" class="font-label text-label-lg text-on-surface-variant py-1.5">For Students</a>
+          <a href="../employer-dashboard/EmployerDashboard.html" class="font-label text-label-lg text-on-surface-variant py-1.5">For Employers</a>
+          <a href="../university-dashboard/UniversityDashboard.html" class="font-label text-label-lg text-secondary py-1.5">For Universities</a>
+          <a href="../opportunities/Opportunities.html" class="font-label text-label-lg text-on-surface-variant py-1.5">Opportunities</a>
+          <a href="../how-it-works/HowItWorks.html" class="font-label text-label-lg text-on-surface-variant py-1.5">How It Works</a>
+          <a href="../about/AboutContact.html" class="font-label text-label-lg text-on-surface-variant py-1.5">About</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1 py-8 lg:py-12">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col gap-8">
+
+        <!-- Institutional Header -->
+        <section class="bg-midnight-navy text-on-primary rounded-xl p-6 lg:p-8 flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+          <div class="max-w-2xl flex flex-col gap-2">
+            <div class="flex flex-wrap items-center gap-2.5">
+              <span class="px-2.5 py-0.5 rounded-full bg-teal text-on-teal font-label text-label-sm">Career Development Office · Demo View</span>
+              <span class="font-label text-label-sm text-lime">Illustrative Cohort Metrics</span>
+            </div>
+            <h1 class="font-headline text-display-md-mobile lg:text-display-md text-on-primary">University Readiness Dashboard</h1>
+            <p class="font-body text-body-md text-primary-container">
+              Equip Career Development Offices with cohort-level readiness visibility, skill-gap insights, and structured industry engagement pathways.
+            </p>
+          </div>
+          <a href="../about/AboutContact.html" class="px-5 py-3 rounded bg-lime text-on-lime font-label text-label-lg self-start lg:self-center hover:opacity-90">
+            Request Institutional Pilot
+          </a>
+        </section>
+
+        <!-- Cohort Overview Metrics -->
+        <section class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+          <article class="bg-surface-container-lowest border border-outline-variant rounded-lg p-5 flex flex-col gap-2">
+            <span class="font-label text-label-sm text-on-surface-variant">Final-Year Cohort (Demo)</span>
+            <span class="font-headline text-display-md-mobile text-on-surface tabular-nums">420</span>
+            <p class="font-body text-body-sm text-secondary">78% active this semester</p>
+          </article>
+          <article class="bg-surface-container-lowest border border-outline-variant rounded-lg p-5 flex flex-col gap-2">
+            <span class="font-label text-label-sm text-on-surface-variant">Avg. Readiness Score</span>
+            <span class="font-headline text-display-md-mobile text-on-surface tabular-nums">76%</span>
+            <p class="font-body text-body-sm text-on-surface-variant">+14% vs baseline intake</p>
+          </article>
+          <article class="bg-surface-container-lowest border border-outline-variant rounded-lg p-5 flex flex-col gap-2">
+            <span class="font-label text-label-sm text-on-surface-variant">Academy Modules Done</span>
+            <span class="font-headline text-display-md-mobile text-on-surface tabular-nums">1,840</span>
+            <p class="font-body text-body-sm text-on-surface-variant">Across 8 core workplace topics</p>
+          </article>
+          <article class="bg-surface-container-lowest border border-outline-variant rounded-lg p-5 flex flex-col gap-2">
+            <span class="font-label text-label-sm text-on-surface-variant">Verified Portfolios</span>
+            <span class="font-headline text-display-md-mobile text-secondary tabular-nums">215</span>
+            <p class="font-body text-body-sm text-on-surface-variant">Ready for employer discovery</p>
+          </article>
+        </section>
+
+        <!-- Skill-Gap Insights & Department Participation -->
+        <section class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+          <div class="lg:col-span-7 bg-surface-container-lowest border border-outline-variant rounded-xl p-6 flex flex-col gap-5">
+            <div>
+              <h2 class="font-headline text-title-lg text-on-surface">Cohort Skill-Gap Insights (Demo Data)</h2>
+              <p class="font-body text-body-sm text-on-surface-variant">Where graduating students need targeted support before campus recruitment</p>
+            </div>
+
+            <div class="flex flex-col gap-4">
+              <div>
+                <div class="flex justify-between mb-1.5">
+                  <span class="font-label text-label-md text-on-surface">Professional Email &amp; Business Writing</span>
+                  <span class="font-mono text-mono-md text-secondary tabular-nums">82% Proficient</span>
+                </div>
+                <div class="w-full h-2.5 rounded-full bg-surface-container-low overflow-hidden">
+                  <div class="h-full bg-teal rounded-full" style="width: 82%;"></div>
+                </div>
+              </div>
+
+              <div>
+                <div class="flex justify-between mb-1.5">
+                  <span class="font-label text-label-md text-on-surface">Digital Workplace Tools &amp; Collaboration</span>
+                  <span class="font-mono text-mono-md text-on-surface tabular-nums">74% Proficient</span>
+                </div>
+                <div class="w-full h-2.5 rounded-full bg-surface-container-low overflow-hidden">
+                  <div class="h-full bg-primary rounded-full" style="width: 74%;"></div>
+                </div>
+              </div>
+
+              <div>
+                <div class="flex justify-between mb-1.5">
+                  <span class="font-label text-label-md text-on-surface">Structured Interview Confidence (STAR)</span>
+                  <span class="font-mono text-mono-md text-warning tabular-nums">58% Proficient (Focus Area)</span>
+                </div>
+                <div class="w-full h-2.5 rounded-full bg-surface-container-low overflow-hidden">
+                  <div class="h-full bg-lime rounded-full" style="width: 58%;"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-5 bg-surface-container-lowest border border-outline-variant rounded-xl p-6 flex flex-col justify-between gap-5">
+            <div class="flex flex-col gap-4">
+              <h2 class="font-headline text-title-lg text-on-surface">Career Office Resources &amp; Engagement</h2>
+              <div class="p-4 rounded-lg bg-surface-container-low border border-outline-variant/60 flex flex-col gap-1">
+                <h3 class="font-headline text-title-md text-on-surface">Faculty Workshop Toolkits</h3>
+                <p class="font-body text-body-sm text-on-surface-variant">Ready-to-run 60-minute sessions on CV evidence, email etiquette, and mock interviews.</p>
+              </div>
+              <div class="p-4 rounded-lg bg-surface-container-low border border-outline-variant/60 flex flex-col gap-1">
+                <h3 class="font-headline text-title-md text-on-surface">Industry Micro-Project Sprints</h3>
+                <p class="font-body text-body-sm text-on-surface-variant">Connect final-year students with 2–4 week remote briefs to build real portfolio proof.</p>
+              </div>
+            </div>
+            <a href="../about/AboutContact.html" class="w-full inline-flex items-center justify-center gap-2 px-4 py-3 rounded bg-primary text-on-primary font-label text-label-lg">
+              <span>Explore Institutional Partnership</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+        </section>
+
+      </div>
+    </main>
+
+    <!-- Shared Footer -->
+    <footer class="bg-midnight-navy text-on-primary border-t border-outline-variant/20 mt-12">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+        <div>
+          <p class="font-headline text-title-md text-on-primary">KaajReady BD — University Dashboard</p>
+          <p class="font-body text-body-sm text-primary-container">Illustrative institutional analytics using demo data.</p>
+        </div>
+        <div class="flex flex-wrap gap-4 font-body text-body-sm text-primary-container">
+          <a href="../home/Homepage.html" class="hover:text-teal">Home</a>
+          <a href="../employer-dashboard/EmployerDashboard.html" class="hover:text-teal">Employer Dashboard</a>
+          <a href="../about/AboutContact.html" class="hover:text-teal">About</a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+
+</body></html>

@@ -1,0 +1,367 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Workplace Readiness Academy — KaajReady BD</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="532f1311a10ea8f9===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'midnight-navy': '#101827',
+        'teal': '#18C6B3',
+        'on-teal': '#101827',
+        'lime': '#C8F36A',
+        'on-lime': '#101827',
+        'off-white': '#F7F8FA',
+        'primary': '#101827',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#DBE2F8',
+        'on-primary-container': '#101827',
+        'secondary': '#006B60',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#B4FFF1',
+        'on-secondary-container': '#00201C',
+        'tertiary': '#4C6700',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#D7FF81',
+        'on-tertiary-container': '#141F00',
+        'surface': '#F7F8FA',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F0F0F7',
+        'surface-container': '#E2E2E9',
+        'surface-container-high': '#DBE2F8',
+        'on-surface': '#101827',
+        'on-surface-variant': '#45474C',
+        'outline': '#76777D',
+        'outline-variant': '#C6C6CD',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#410002',
+        'success': '#006B60',
+        'on-success': '#FFFFFF',
+        'warning': '#855300',
+        'on-warning': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '80px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Manrope"', 'sans-serif'],
+        'headline': ['"Manrope"', 'sans-serif'],
+        'title': ['"Manrope"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-1.2px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.6px', fontWeight: '800' }],
+        'display-md': ['44px', { lineHeight: '50px', letterSpacing: '-0.8px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.6px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '450ms',
+        'progress-fill': '700ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'progress-fill': '100ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.16, 1, 0.3, 1)',
+        'progress-fill': 'cubic-bezier(0.22, 1, 0.36, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Manrope:wght@600;700;800&amp;family=Source+Code+Pro:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Shared Header -->
+    <header class="sticky top-0 z-40 bg-surface-container-lowest border-b border-outline-variant">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+        <a href="../home/Homepage.html" class="flex items-center gap-2.5 shrink-0">
+          <svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+            <rect width="32" height="32" rx="8" fill="#101827"></rect>
+            <path d="M9 16.5L13.5 21L23 11" stroke="#18C6B3" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path>
+            <circle cx="23" cy="11" r="2.5" fill="#C8F36A"></circle>
+          </svg>
+          <span class="font-headline text-title-lg text-on-surface tracking-tight">KaajReady BD</span>
+        </a>
+
+        <nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-6">
+          <a href="../home/Homepage.html" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface">Home</a>
+          <a href="../student-dashboard/StudentDashboard.html" class="font-label text-label-lg text-secondary border-b-2 border-teal py-1">For Students</a>
+          <a href="../employer-dashboard/EmployerDashboard.html" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface">For Employers</a>
+          <a href="../university-dashboard/UniversityDashboard.html" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface">For Universities</a>
+          <a href="../opportunities/Opportunities.html" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface">Opportunities</a>
+          <a href="../how-it-works/HowItWorks.html" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface">How It Works</a>
+          <a href="../about/AboutContact.html" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface">About</a>
+        </nav>
+
+        <div class="flex items-center gap-3">
+          <a href="../student-dashboard/StudentDashboard.html" class="hidden sm:inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded bg-primary text-on-primary font-label text-label-lg hover:bg-midnight-navy/90">
+            <span>Get Started</span>
+          </a>
+          <button type="button" onclick="document.getElementById(&#39;mobile-nav&#39;).classList.toggle(&#39;hidden&#39;)" aria-label="Open navigation menu" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded bg-surface-container-lowest border border-outline-variant text-on-surface">
+            <span class="material-symbols-outlined" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+      <div id="mobile-nav" class="hidden lg:hidden bg-surface-container-lowest border-t border-outline-variant px-4 py-4">
+        <nav class="flex flex-col gap-3" aria-label="Mobile Navigation">
+          <a href="../home/Homepage.html" class="font-label text-label-lg text-on-surface-variant py-1.5">Home</a>
+          <a href="../student-dashboard/StudentDashboard.html" class="font-label text-label-lg text-secondary py-1.5">For Students</a>
+          <a href="../employer-dashboard/EmployerDashboard.html" class="font-label text-label-lg text-on-surface-variant py-1.5">For Employers</a>
+          <a href="../university-dashboard/UniversityDashboard.html" class="font-label text-label-lg text-on-surface-variant py-1.5">For Universities</a>
+          <a href="../opportunities/Opportunities.html" class="font-label text-label-lg text-on-surface-variant py-1.5">Opportunities</a>
+          <a href="../how-it-works/HowItWorks.html" class="font-label text-label-lg text-on-surface-variant py-1.5">How It Works</a>
+          <a href="../about/AboutContact.html" class="font-label text-label-lg text-on-surface-variant py-1.5">About</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1">
+      <!-- Page Hero -->
+      <section class="bg-midnight-navy text-on-primary py-12 lg:py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col lg:flex-row lg:items-end justify-between gap-6">
+          <div class="max-w-2xl flex flex-col gap-3">
+            <span class="px-3 py-1 rounded-full bg-teal text-on-teal font-label text-label-sm self-start">Stage 1: Learn · Demo Curriculum</span>
+            <h1 class="font-headline text-display-md-mobile lg:text-display-md text-on-primary">Workplace Readiness Academy</h1>
+            <p class="font-body text-body-lg text-primary-container">
+              Short, practical modules designed around real Bangladeshi office expectations—from writing clear emails to running structured team updates.
+            </p>
+          </div>
+          <div class="bg-surface-container-lowest/10 border border-outline-variant/25 rounded-lg p-4 min-w-[240px]">
+            <div class="flex justify-between items-center mb-2">
+              <span class="font-label text-label-md text-primary-container">Academy Progress</span>
+              <span id="academy-progress-pct" class="font-mono text-mono-md text-lime tabular-nums">6 / 8</span>
+            </div>
+            <div class="w-full h-2 rounded-full bg-midnight-navy overflow-hidden">
+              <div id="academy-progress-bar" class="h-full bg-teal rounded-full transition-all duration-progress-fill" style="width: 75%;"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 8 Core Learning Modules + Interactive Exercise -->
+      <section class="py-12 lg:py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-8">
+
+          <!-- Left: 8 Modules Grid -->
+          <div class="lg:col-span-7 flex flex-col gap-4">
+            <h2 class="font-headline text-headline-sm text-on-surface">8 Core Workplace Modules</h2>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <button type="button" onclick="selectModule(0)" class="module-btn text-left p-5 rounded-lg bg-surface-container-lowest border-2 border-teal flex flex-col gap-2">
+                <div class="flex items-center justify-between w-full">
+                  <span class="material-symbols-outlined text-secondary" aria-hidden="true">mail</span>
+                  <span class="px-2 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label text-label-sm">Completed</span>
+                </div>
+                <h3 class="font-headline text-title-md text-on-surface">1. Professional Email Writing</h3>
+                <p class="font-body text-body-sm text-on-surface-variant">Subject lines, tone, CC/BCC etiquette, and concise requests.</p>
+              </button>
+
+              <button type="button" onclick="selectModule(1)" class="module-btn text-left p-5 rounded-lg bg-surface-container-lowest border border-outline-variant hover:border-teal flex flex-col gap-2">
+                <div class="flex items-center justify-between w-full">
+                  <span class="material-symbols-outlined text-secondary" aria-hidden="true">badge</span>
+                  <span class="px-2 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label text-label-sm">Completed</span>
+                </div>
+                <h3 class="font-headline text-title-md text-on-surface">2. Office Etiquette &amp; Manners</h3>
+                <p class="font-body text-body-sm text-on-surface-variant">Punctuality, dress norms, respectful hierarchy, and feedback.</p>
+              </button>
+
+              <button type="button" onclick="selectModule(2)" class="module-btn text-left p-5 rounded-lg bg-surface-container-lowest border border-outline-variant hover:border-teal flex flex-col gap-2">
+                <div class="flex items-center justify-between w-full">
+                  <span class="material-symbols-outlined text-secondary" aria-hidden="true">forum</span>
+                  <span class="px-2 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label text-label-sm">Completed</span>
+                </div>
+                <h3 class="font-headline text-title-md text-on-surface">3. Business Communication</h3>
+                <p class="font-body text-body-sm text-on-surface-variant">Writing status updates, flagging blockers early, and clarity.</p>
+              </button>
+
+              <button type="button" onclick="selectModule(3)" class="module-btn text-left p-5 rounded-lg bg-surface-container-lowest border border-outline-variant hover:border-teal flex flex-col gap-2">
+                <div class="flex items-center justify-between w-full">
+                  <span class="material-symbols-outlined text-secondary" aria-hidden="true">groups</span>
+                  <span class="px-2 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label text-label-sm">Completed</span>
+                </div>
+                <h3 class="font-headline text-title-md text-on-surface">4. Meeting Etiquette</h3>
+                <p class="font-body text-body-sm text-on-surface-variant">Agendas, note-taking, camera/mic habits, and follow-ups.</p>
+              </button>
+
+              <button type="button" onclick="selectModule(4)" class="module-btn text-left p-5 rounded-lg bg-surface-container-lowest border border-outline-variant hover:border-teal flex flex-col gap-2">
+                <div class="flex items-center justify-between w-full">
+                  <span class="material-symbols-outlined text-secondary" aria-hidden="true">handshake</span>
+                  <span class="px-2 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label text-label-sm">Completed</span>
+                </div>
+                <h3 class="font-headline text-title-md text-on-surface">5. Teamwork &amp; Collaboration</h3>
+                <p class="font-body text-body-sm text-on-surface-variant">Shared ownership, handoffs, and resolving disagreements calmly.</p>
+              </button>
+
+              <button type="button" onclick="selectModule(5)" class="module-btn text-left p-5 rounded-lg bg-surface-container-lowest border border-outline-variant hover:border-teal flex flex-col gap-2">
+                <div class="flex items-center justify-between w-full">
+                  <span class="material-symbols-outlined text-secondary" aria-hidden="true">co_present</span>
+                  <span class="px-2 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label text-label-sm">Completed</span>
+                </div>
+                <h3 class="font-headline text-title-md text-on-surface">6. Presentation Skills</h3>
+                <p class="font-body text-body-sm text-on-surface-variant">Structuring 5-minute decks and speaking with calm pacing.</p>
+              </button>
+
+              <button type="button" onclick="selectModule(6)" class="module-btn text-left p-5 rounded-lg bg-surface-container-lowest border border-outline-variant hover:border-teal flex flex-col gap-2">
+                <div class="flex items-center justify-between w-full">
+                  <span class="material-symbols-outlined text-on-surface-variant" aria-hidden="true">laptop_mac</span>
+                  <span class="px-2 py-0.5 rounded-full bg-lime text-on-lime font-label text-label-sm">In Progress</span>
+                </div>
+                <h3 class="font-headline text-title-md text-on-surface">7. Digital Workplace Tools</h3>
+                <p class="font-body text-body-sm text-on-surface-variant">Google Workspace, Slack/Teams etiquette, and task boards.</p>
+              </button>
+
+              <button type="button" onclick="selectModule(7)" class="module-btn text-left p-5 rounded-lg bg-surface-container-lowest border border-outline-variant hover:border-teal flex flex-col gap-2">
+                <div class="flex items-center justify-between w-full">
+                  <span class="material-symbols-outlined text-on-surface-variant" aria-hidden="true">schedule</span>
+                  <span class="px-2 py-0.5 rounded-full bg-surface-container-low text-on-surface-variant font-label text-label-sm">Up Next</span>
+                </div>
+                <h3 class="font-headline text-title-md text-on-surface">8. Time Management &amp; Responsibility</h3>
+                <p class="font-body text-body-sm text-on-surface-variant">Prioritizing tasks, estimating effort, and owning deadlines.</p>
+              </button>
+            </div>
+          </div>
+
+          <!-- Right: Interactive Practical Scenario Exercise -->
+          <div class="lg:col-span-5">
+            <div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-6 flex flex-col gap-5 sticky top-24">
+              <div class="flex items-center justify-between gap-2">
+                <span class="px-2.5 py-1 rounded-full bg-lime text-on-lime font-label text-label-sm">Interactive Scenario</span>
+                <span id="scenario-module-tag" class="font-label text-label-sm text-secondary">Module 1 · 10 min</span>
+              </div>
+
+              <div>
+                <h2 id="scenario-title" class="font-headline text-title-lg text-on-surface">Practical Exercise: Delaying a Task Professionally</h2>
+                <p id="scenario-desc" class="font-body text-body-md text-on-surface-variant mt-2">
+                  You realize at 2:00 PM that your campaign report will not be ready by the 5:00 PM deadline because data from another team arrived late. What is the best email response to your manager?
+                </p>
+              </div>
+
+              <div class="flex flex-col gap-3" id="scenario-options">
+                <button type="button" onclick="answerScenario(false, &#39;Waiting until 5:00 PM creates last-minute stress for your manager and leaves no time to adjust.&#39;)" class="text-left p-4 rounded-lg border border-outline-variant hover:border-primary font-body text-body-sm text-on-surface">
+                  A. Wait until 4:55 PM and send a quick message saying you are still working on it.
+                </button>
+                <button type="button" onclick="answerScenario(true, &#39;Correct! Flagging the blocker early, explaining the reason briefly, and proposing a realistic new time shows ownership.&#39;)" class="text-left p-4 rounded-lg border border-outline-variant hover:border-teal font-body text-body-sm text-on-surface">
+                  B. Email at 2:15 PM explaining the late data input, share what is already drafted, and propose delivering the final report by 11:00 AM tomorrow.
+                </button>
+                <button type="button" onclick="answerScenario(false, &#39;Blaming another team without proposing a clear next step sounds defensive rather than solution-focused.&#39;)" class="text-left p-4 rounded-lg border border-outline-variant hover:border-primary font-body text-body-sm text-on-surface">
+                  C. Forward the other team&#39;s email to your manager and say it is not your fault.
+                </button>
+              </div>
+
+              <div id="scenario-feedback" class="hidden p-4 rounded-lg border font-body text-body-sm"></div>
+
+              <div class="pt-3 border-t border-outline-variant/60 flex items-center justify-between gap-3">
+                <span class="font-body text-body-sm text-on-surface-variant">Demo Interactive Check</span>
+                <a href="../confidence-lab/CareerConfidenceLab.html" class="inline-flex items-center gap-1.5 font-label text-label-md text-secondary hover:underline">
+                  <span>Practise in Confidence Lab</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+    </main>
+
+    <!-- Shared Footer -->
+    <footer class="bg-midnight-navy text-on-primary border-t border-outline-variant/20 mt-12">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+        <div>
+          <p class="font-headline text-title-md text-on-primary">KaajReady BD — Workplace Readiness Academy</p>
+          <p class="font-body text-body-sm text-primary-container">Interactive demo curriculum for Bangladesh graduates.</p>
+        </div>
+        <div class="flex flex-wrap gap-4 font-body text-body-sm text-primary-container">
+          <a href="../student-dashboard/StudentDashboard.html" class="hover:text-teal">Student Dashboard</a>
+          <a href="../confidence-lab/CareerConfidenceLab.html" class="hover:text-teal">Confidence Lab</a>
+          <a href="../opportunities/Opportunities.html" class="hover:text-teal">Opportunities</a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    const modules = [
+      { tag: 'Module 1 · 10 min', title: 'Practical Exercise: Delaying a Task Professionally', desc: 'You realize at 2:00 PM that your campaign report will not be ready by the 5:00 PM deadline because data from another team arrived late. What is the best email response to your manager?' },
+      { tag: 'Module 2 · 12 min', title: 'Practical Exercise: First-Week Office Etiquette', desc: 'You are joining a hybrid team meeting in Dhaka and notice two senior colleagues speaking. You have a clarifying question—how should you contribute?' },
+      { tag: 'Module 3 · 15 min', title: 'Practical Exercise: Concise Weekly Update', desc: 'Your supervisor asks for a Friday progress update on Slack. Which format makes your work easiest to review?' },
+      { tag: 'Module 4 · 10 min', title: 'Practical Exercise: Meeting Follow-Up Notes', desc: 'After a 30-minute client kickoff, what should your follow-up email include within two hours?' },
+      { tag: 'Module 5 · 12 min', title: 'Practical Exercise: Constructive Team Handoff', desc: 'You are handing off a slide deck to a teammate before a deadline. What makes the handoff reliable?' },
+      { tag: 'Module 6 · 15 min', title: 'Practical Exercise: Structuring a 5-Minute Brief', desc: 'When presenting campaign results to a busy manager, what should appear on slide one?' },
+      { tag: 'Module 7 · 15 min', title: 'Practical Exercise: Shared Drive & File Naming', desc: 'Which file naming convention prevents confusion in a shared team folder?' },
+      { tag: 'Module 8 · 12 min', title: 'Practical Exercise: Managing Competing Deadlines', desc: 'Two managers assign urgent tasks due tomorrow morning. What is your first step?' }
+    ];
+    function selectModule(idx) {
+      const m = modules[idx];
+      document.getElementById('scenario-module-tag').textContent = m.tag;
+      document.getElementById('scenario-title').textContent = m.title;
+      document.getElementById('scenario-desc').textContent = m.desc;
+      document.getElementById('scenario-feedback').classList.add('hidden');
+      document.querySelectorAll('.module-btn').forEach((btn, i) => {
+        btn.className = i === idx
+          ? 'module-btn text-left p-5 rounded-lg bg-surface-container-lowest border-2 border-teal flex flex-col gap-2'
+          : 'module-btn text-left p-5 rounded-lg bg-surface-container-lowest border border-outline-variant hover:border-teal flex flex-col gap-2';
+      });
+    }
+    function answerScenario(isCorrect, message) {
+      const box = document.getElementById('scenario-feedback');
+      box.classList.remove('hidden');
+      box.className = isCorrect
+        ? 'p-4 rounded-lg border border-teal bg-secondary-container/40 text-on-secondary-container font-body text-body-sm'
+        : 'p-4 rounded-lg border border-error bg-error-container text-on-error-container font-body text-body-sm';
+      box.textContent = message;
+    }
+  </script>
+
+
+</body></html>

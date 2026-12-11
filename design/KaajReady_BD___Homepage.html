@@ -1,0 +1,787 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KaajReady BD — From Graduate to Workplace-Ready</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="532f1311a10ea8f9===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'midnight-navy': '#101827',
+        'teal': '#18C6B3',
+        'on-teal': '#101827',
+        'lime': '#C8F36A',
+        'on-lime': '#101827',
+        'off-white': '#F7F8FA',
+        'primary': '#101827',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#DBE2F8',
+        'on-primary-container': '#101827',
+        'secondary': '#006B60',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#B4FFF1',
+        'on-secondary-container': '#00201C',
+        'tertiary': '#4C6700',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#D7FF81',
+        'on-tertiary-container': '#141F00',
+        'surface': '#F7F8FA',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F0F0F7',
+        'surface-container': '#E2E2E9',
+        'surface-container-high': '#DBE2F8',
+        'on-surface': '#101827',
+        'on-surface-variant': '#45474C',
+        'outline': '#76777D',
+        'outline-variant': '#C6C6CD',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#410002',
+        'success': '#006B60',
+        'on-success': '#FFFFFF',
+        'warning': '#855300',
+        'on-warning': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '80px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Manrope"', 'sans-serif'],
+        'headline': ['"Manrope"', 'sans-serif'],
+        'title': ['"Manrope"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-1.2px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.6px', fontWeight: '800' }],
+        'display-md': ['44px', { lineHeight: '50px', letterSpacing: '-0.8px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.6px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '450ms',
+        'progress-fill': '700ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'progress-fill': '100ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.16, 1, 0.3, 1)',
+        'progress-fill': 'cubic-bezier(0.22, 1, 0.36, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Manrope:wght@600;700;800&amp;family=Source+Code+Pro:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    .reveal-item { opacity: 0; transform: translateY(14px); transition: opacity 450ms cubic-bezier(0.16, 1, 0.3, 1), transform 450ms cubic-bezier(0.16, 1, 0.3, 1); }
+    .reveal-item.is-visible { opacity: 1; transform: translateY(0); }
+    @media (prefers-reduced-motion: reduce) {
+      .reveal-item { opacity: 1 !important; transform: none !important; transition: none !important; }
+      html { scroll-behavior: auto !important; }
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Shared Header -->
+    <header class="sticky top-0 z-40 bg-surface-container-lowest border-b border-outline-variant">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+        <a href="../home/Homepage.html" class="flex items-center gap-2.5 shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal rounded-sm">
+          <svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+            <rect width="32" height="32" rx="8" fill="#101827"></rect>
+            <path d="M9 16.5L13.5 21L23 11" stroke="#18C6B3" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path>
+            <circle cx="23" cy="11" r="2.5" fill="#C8F36A"></circle>
+          </svg>
+          <span class="font-headline text-title-lg text-on-surface tracking-tight" data-design-text-token="title-lg">KaajReady BD</span>
+        </a>
+
+        <nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-6">
+          <a href="../home/Homepage.html" class="font-label text-label-lg text-secondary border-b-2 border-teal py-1" aria-current="page">Home</a>
+          <a href="../student-dashboard/StudentDashboard.html" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">For Students</a>
+          <a href="../employer-dashboard/EmployerDashboard.html" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">For Employers</a>
+          <a href="../university-dashboard/UniversityDashboard.html" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">For Universities</a>
+          <a href="../opportunities/Opportunities.html" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">Opportunities</a>
+          <a href="../how-it-works/HowItWorks.html" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">How It Works</a>
+          <a href="../about/AboutContact.html" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">About</a>
+        </nav>
+
+        <div class="flex items-center gap-3">
+          <button type="button" onclick="openGetStartedModal()" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="hidden sm:inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded bg-primary text-on-primary font-label text-label-lg hover:bg-midnight-navy/90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal transition-transform duration-state-change active:scale-[0.98]">
+            <span data-design-text-token="label-lg">Get Started</span>
+          </button>
+          <button type="button" onclick="toggleMobileMenu()" aria-label="Open navigation menu" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded bg-surface-container-lowest border border-outline-variant text-on-surface">
+            <span class="material-symbols-outlined" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <div id="mobile-nav" class="hidden lg:hidden bg-surface-container-lowest border-t border-outline-variant px-4 py-4">
+        <nav class="flex flex-col gap-3" aria-label="Mobile Navigation">
+          <a href="../home/Homepage.html" class="font-label text-label-lg text-secondary py-1.5">Home</a>
+          <a href="../student-dashboard/StudentDashboard.html" class="font-label text-label-lg text-on-surface-variant py-1.5">For Students</a>
+          <a href="../employer-dashboard/EmployerDashboard.html" class="font-label text-label-lg text-on-surface-variant py-1.5">For Employers</a>
+          <a href="../university-dashboard/UniversityDashboard.html" class="font-label text-label-lg text-on-surface-variant py-1.5">For Universities</a>
+          <a href="../opportunities/Opportunities.html" class="font-label text-label-lg text-on-surface-variant py-1.5">Opportunities</a>
+          <a href="../how-it-works/HowItWorks.html" class="font-label text-label-lg text-on-surface-variant py-1.5">How It Works</a>
+          <a href="../about/AboutContact.html" class="font-label text-label-lg text-on-surface-variant py-1.5">About</a>
+          <button type="button" onclick="openGetStartedModal()" class="mt-2 w-full px-4 py-2.5 rounded bg-primary text-on-primary font-label text-label-lg text-center">Get Started</button>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- Hero Section -->
+      <section class="bg-midnight-navy text-on-primary py-16 lg:py-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+          <div class="lg:col-span-6 flex flex-col gap-6">
+            <div class="inline-flex items-center gap-2 self-start px-3 py-1 rounded-full bg-surface-container-lowest/10 border border-teal/40">
+              <span class="w-2 h-2 rounded-full bg-lime" aria-hidden="true"></span>
+              <span class="font-label text-label-md text-lime" data-design-text-token="label-md">From Graduate to Workplace-Ready</span>
+            </div>
+
+            <h1 class="font-headline text-display-lg-mobile lg:text-display-lg text-on-primary text-balance">
+              Your Degree Is the Start. Your Skills Make the Difference.
+            </h1>
+
+            <p class="font-body text-body-lg text-primary-container text-pretty max-w-prose">
+              Academic knowledge is important. But workplace confidence, professional behaviour and practical experience help you turn your education into a career.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-4 pt-2">
+              <a href="../student-dashboard/StudentDashboard.html" data-component-id="button-teal" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded bg-teal text-on-teal font-label text-label-lg hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-lime transition-transform duration-state-change active:scale-[0.98]">
+                <span data-design-text-token="label-lg">Start Your Career Journey</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+              <a href="../employer-dashboard/EmployerDashboard.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded border border-outline-variant/40 text-on-primary font-label text-label-lg hover:bg-surface-container-lowest/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Explore for Employers</span>
+              </a>
+            </div>
+
+            <p class="font-body text-body-sm text-primary-container/80 pt-1">
+              Core promise: <strong class="text-on-primary font-semibold">Don&#39;t Just Say You&#39;re Ready. Show It.</strong>
+            </p>
+          </div>
+
+          <!-- Hero Right: Graduate Readiness Dashboard Preview + Photo -->
+          <div class="lg:col-span-6 relative">
+            <div class="bg-surface-container-lowest text-on-surface rounded-xl border border-outline-variant p-5 sm:p-6 flex flex-col gap-5">
+              <div class="flex items-center justify-between gap-4 border-b border-outline-variant/60 pb-4">
+                <div class="flex items-center gap-3">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrDRbgRfC_g9UvES9WHh6cSwlwhaJgXGC3y43THFET7eh18kfxEU2ld-UflHlyJ9-4GrOaXkOGZte3M0zP6TC7O-sXJMMJ6gjEdBhquuKHLUkQGN6m4HjXS3VFgwFQmofSs7uOqZv3pfC1yLS_Rioj18cWq3LM8jhDRouKuH9Bj-kDNM7bZzvMXpSui_2z-b4CddCqQPpUOUJ048SGxdHThgPbHTQAGIg7Oyudb6vBGFYw5LRXfgs2xGJ5P1pHnx6Q" alt="Ariful Islam demo graduate profile" class="w-11 h-11 rounded-full object-cover border border-outline-variant" data-stitch-original-src="349aff9293dbf8eb===../../images/avatar_student_ariful.jpg">
+                  <div>
+                    <p class="font-headline text-title-md text-on-surface">Ariful Islam</p>
+                    <p class="font-body text-body-sm text-on-surface-variant">BBA Graduate · Dhaka · Track: Digital Marketing</p>
+                  </div>
+                </div>
+                <span class="px-2.5 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label text-label-sm">Demo Preview</span>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                <div class="p-4 rounded-md bg-surface-container-low border border-outline-variant/50">
+                  <p class="font-label text-label-sm text-on-surface-variant">Readiness Index</p>
+                  <p class="font-headline text-headline-md text-on-surface tabular-nums mt-1">84%</p>
+                  <p class="font-body text-body-sm text-secondary mt-0.5">Workplace-Ready</p>
+                </div>
+                <div class="p-4 rounded-md bg-surface-container-low border border-outline-variant/50">
+                  <p class="font-label text-label-sm text-on-surface-variant">Verified Tasks</p>
+                  <p class="font-headline text-headline-md text-on-surface tabular-nums mt-1">6 / 8</p>
+                  <p class="font-body text-body-sm text-on-surface-variant mt-0.5">Portfolio Proof</p>
+                </div>
+                <div class="p-4 rounded-md bg-midnight-navy text-on-primary">
+                  <p class="font-label text-label-sm text-primary-container">Confidence Lab</p>
+                  <p class="font-headline text-headline-md text-lime tabular-nums mt-1">4.5/5</p>
+                  <p class="font-body text-body-sm text-primary-container mt-0.5">Mock Interview</p>
+                </div>
+              </div>
+
+              <div class="flex flex-col gap-3">
+                <div class="flex items-center justify-between text-body-sm">
+                  <span class="font-label text-label-md text-on-surface">Business Communication &amp; Email Etiquette</span>
+                  <span class="font-mono text-mono-md text-secondary tabular-nums">92%</span>
+                </div>
+                <div class="w-full h-2 rounded-full bg-surface-container-low overflow-hidden">
+                  <div class="h-full bg-teal rounded-full" style="width: 92%;"></div>
+                </div>
+                <div class="flex items-center justify-between text-body-sm">
+                  <span class="font-label text-label-md text-on-surface">Practical Micro-Project Evidence</span>
+                  <span class="font-mono text-mono-md text-on-surface tabular-nums">78%</span>
+                </div>
+                <div class="w-full h-2 rounded-full bg-surface-container-low overflow-hidden">
+                  <div class="h-full bg-primary rounded-full" style="width: 78%;"></div>
+                </div>
+              </div>
+
+              <div class="rounded-lg overflow-hidden border border-outline-variant/60">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAR0VbKniOt4UCZNhnq2jWPrhAoX9HhaC2x1qB-w7O6wH60LBj-_rviPgRTMjQbDcBVSWN8ASlKo8UaIQX4jvZvaCi3RUn7anCrWkJxe_dPESdEyGTcgq-O5iGRWsriVo_AUdWQza9UX02na_-ZF6JBO33lT1nlkdscuWnbIhh1l5aPWffzJdA4AFBG7iSXgAbAsF79twY7xenfz8-kVKiseQU96ZE_RS4-8Fs_Nu8Qm-Obchty0WSrXM44UwqH" alt="Bangladeshi university graduate working on career readiness tasks" class="w-full h-44 object-cover" data-stitch-original-src="994968e83b8bb81c===../../images/hero_graduate_laptop.jpg">
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Storytelling: The Problem & The Opportunity -->
+      <section class="py-16 lg:py-24 bg-surface-container-lowest border-b border-outline-variant">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center reveal-item">
+          <div class="lg:col-span-5">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDqfVcKzeF6ldjCNxQgAkZG-gR3AecVIALzXd_3wPC88_V4QZcYHfJxteXtT5zpqzjCf5l6bUl-NSaVILPZH_d41BNyzXNT2rhukM5zIYYdF_d8pCS7lOqamkxVDhH8Kec_1OwI2QqPGj2Q0B0010Gqawst9JngLx19HZcYNQTe8ziUEOTUnFO0c_nyouNk4BKCbTRvFy9LEJaLqSyc3C9wOfGRLpSVY0pDUh-iLLUq4BwJ_Mb0ig3LqiLYy66xN-np" alt="Graduate preparing job applications and reviewing workplace expectations" class="w-full h-80 lg:h-96 object-cover rounded-xl border border-outline-variant" data-stitch-original-src="2b181b650bf7cb2d===../../images/story_graduate_challenge.jpg">
+          </div>
+          <div class="lg:col-span-7 flex flex-col gap-6">
+            <span class="font-label text-label-md text-secondary uppercase tracking-wider">The Graduate Reality in Bangladesh</span>
+            <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface text-balance">
+              Strong grades on paper, yet stuck at &#34;1–2 years of experience required.&#34;
+            </h2>
+            <p class="font-body text-body-lg text-on-surface-variant text-pretty">
+              Every year, thousands of capable graduates leave Bangladeshi universities with solid academic results—but stumble in interviews, struggle with workplace emails and team expectations, and have no practical proof of work to show recruiters.
+            </p>
+            <p class="font-body text-body-md text-on-surface-variant text-pretty">
+              Employers want candidates who can contribute from week one. KaajReady BD bridges that divide by turning classroom potential into demonstrated workplace readiness.
+            </p>
+            <div class="pt-2">
+              <a href="../how-it-works/HowItWorks.html" class="inline-flex items-center gap-2 font-label text-label-lg text-secondary hover:underline">
+                <span>See how the full journey works</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Three Major Challenges -->
+      <section class="py-16 lg:py-20 bg-surface">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="max-w-2xl mb-12 reveal-item">
+            <span class="font-label text-label-md text-secondary uppercase tracking-wider">Why Graduates Stall</span>
+            <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface mt-2">
+              Three gaps holding back early-career talent
+            </h2>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6 items-stretch">
+            <article class="reveal-item bg-surface-container-lowest border border-outline-variant rounded-lg p-6 flex flex-col gap-4 h-full">
+              <div class="w-11 h-11 rounded-md bg-secondary-container text-on-secondary-container flex items-center justify-center">
+                <span class="material-symbols-outlined" aria-hidden="true">work_history</span>
+              </div>
+              <h3 class="font-headline text-title-lg text-on-surface">The Experience Gap</h3>
+              <p class="font-body text-body-md text-on-surface-variant">
+                Entry-level roles routinely ask for prior office exposure, leaving fresh graduates without real briefs, team workflows, or portfolio samples.
+              </p>
+            </article>
+
+            <article class="reveal-item bg-surface-container-lowest border border-outline-variant rounded-lg p-6 flex flex-col gap-4 h-full">
+              <div class="w-11 h-11 rounded-md bg-primary-container text-on-primary-container flex items-center justify-center">
+                <span class="material-symbols-outlined" aria-hidden="true">mark_email_read</span>
+              </div>
+              <h3 class="font-headline text-title-lg text-on-surface">The Professionalism Gap</h3>
+              <p class="font-body text-body-md text-on-surface-variant">
+                Universities rarely teach structured email writing, meeting etiquette, deadline ownership, or how to collaborate inside modern digital workplaces.
+              </p>
+            </article>
+
+            <article class="reveal-item bg-surface-container-lowest border border-outline-variant rounded-lg p-6 flex flex-col gap-4 h-full">
+              <div class="w-11 h-11 rounded-md bg-tertiary-container text-on-tertiary-container flex items-center justify-center">
+                <span class="material-symbols-outlined" aria-hidden="true">record_voice_over</span>
+              </div>
+              <h3 class="font-headline text-title-lg text-on-surface">The Confidence Gap</h3>
+              <p class="font-body text-body-md text-on-surface-variant">
+                Without guided interview practice and honest feedback, capable candidates freeze when asked to explain their thinking to HR panels.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Four Stages: Learn -> Practise -> Experience -> Showcase -->
+      <section class="py-16 lg:py-24 bg-midnight-navy text-on-primary">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="max-w-2xl mb-12 reveal-item">
+            <span class="font-label text-label-md text-teal uppercase tracking-wider">The KaajReady Solution</span>
+            <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-primary mt-2">
+              Four structured stages from campus to workplace
+            </h2>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 items-stretch">
+            <a href="../academy/WorkplaceReadinessAcademy.html" class="reveal-item group bg-surface-container-lowest/5 border border-outline-variant/25 rounded-lg p-6 flex flex-col justify-between gap-4 hover:border-teal transition-colors duration-state-change">
+              <div class="flex flex-col gap-3">
+                <span class="inline-flex self-start px-3 py-1 rounded-full bg-teal text-on-teal font-label text-label-sm">Stage 1</span>
+                <h3 class="font-headline text-headline-sm text-on-primary">Learn</h3>
+                <p class="font-body text-body-md text-primary-container">
+                  Develop workplace and professional skills through practical modules on communication, etiquette, and tools.
+                </p>
+              </div>
+              <span class="inline-flex items-center gap-1.5 font-label text-label-md text-teal">
+                <span>Explore Academy</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </span>
+            </a>
+
+            <a href="../confidence-lab/CareerConfidenceLab.html" class="reveal-item group bg-surface-container-lowest/5 border border-outline-variant/25 rounded-lg p-6 flex flex-col justify-between gap-4 hover:border-teal transition-colors duration-state-change">
+              <div class="flex flex-col gap-3">
+                <span class="inline-flex self-start px-3 py-1 rounded-full bg-lime text-on-lime font-label text-label-sm">Stage 2</span>
+                <h3 class="font-headline text-headline-sm text-on-primary">Practise</h3>
+                <p class="font-body text-body-md text-primary-container">
+                  Complete realistic job-related assessments, workplace scenarios, and structured mock interviews.
+                </p>
+              </div>
+              <span class="inline-flex items-center gap-1.5 font-label text-label-md text-lime">
+                <span>Open Confidence Lab</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </span>
+            </a>
+
+            <a href="../opportunities/Opportunities.html" class="reveal-item group bg-surface-container-lowest/5 border border-outline-variant/25 rounded-lg p-6 flex flex-col justify-between gap-4 hover:border-teal transition-colors duration-state-change">
+              <div class="flex flex-col gap-3">
+                <span class="inline-flex self-start px-3 py-1 rounded-full bg-teal text-on-teal font-label text-label-sm">Stage 3</span>
+                <h3 class="font-headline text-headline-sm text-on-primary">Experience</h3>
+                <p class="font-body text-body-md text-primary-container">
+                  Explore internships, remote projects, micro-internships, and practical portfolio opportunities.
+                </p>
+              </div>
+              <span class="inline-flex items-center gap-1.5 font-label text-label-md text-teal">
+                <span>Browse Opportunities</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </span>
+            </a>
+
+            <a href="../student-dashboard/StudentDashboard.html" class="reveal-item group bg-surface-container-lowest/5 border border-outline-variant/25 rounded-lg p-6 flex flex-col justify-between gap-4 hover:border-teal transition-colors duration-state-change">
+              <div class="flex flex-col gap-3">
+                <span class="inline-flex self-start px-3 py-1 rounded-full bg-lime text-on-lime font-label text-label-sm">Stage 4</span>
+                <h3 class="font-headline text-headline-sm text-on-primary">Showcase</h3>
+                <p class="font-body text-body-md text-primary-container">
+                  Build an evidence-based portfolio of completed tasks and verified assessment results for employers.
+                </p>
+              </div>
+              <span class="inline-flex items-center gap-1.5 font-label text-label-md text-lime">
+                <span>View Student Dashboard</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Featured Career Tracks -->
+      <section class="py-16 lg:py-24 bg-surface">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12 reveal-item">
+            <div>
+              <span class="font-label text-label-md text-secondary uppercase tracking-wider">Featured Career Tracks</span>
+              <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface mt-2">
+                Focused pathways built for real hiring demand
+              </h2>
+            </div>
+            <a href="../student-dashboard/StudentDashboard.html" class="font-label text-label-lg text-secondary hover:underline inline-flex items-center gap-1.5">
+              <span>Preview tracks in Student Dashboard</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6 items-stretch">
+            <a href="../academy/WorkplaceReadinessAcademy.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="reveal-item group bg-surface-container-lowest border border-outline-variant rounded-lg p-6 flex flex-col justify-between gap-5 hover:border-teal hover:-translate-y-0.5 transition-all duration-state-change">
+              <div class="flex flex-col gap-3">
+                <div class="flex items-center justify-between">
+                  <span class="px-2.5 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label text-label-sm">Track 01</span>
+                  <span class="material-symbols-outlined text-on-surface-variant group-hover:text-secondary" aria-hidden="true">campaign</span>
+                </div>
+                <h3 class="font-headline text-title-lg text-on-surface group-hover:text-secondary" data-design-text-token="title-lg">Digital Marketing</h3>
+                <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                  Content briefs, campaign reporting, audience research, and client communication exercises tailored to Dhaka agencies and growth teams.
+                </p>
+              </div>
+              <div class="pt-4 border-t border-outline-variant/60 flex items-center justify-between font-label text-label-md text-on-surface">
+                <span>6 Applied Tasks · Demo Track</span>
+                <span class="material-symbols-outlined text-title-md text-secondary" aria-hidden="true">arrow_forward</span>
+              </div>
+            </a>
+
+            <a href="../confidence-lab/CareerConfidenceLab.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="reveal-item group bg-surface-container-lowest border border-outline-variant rounded-lg p-6 flex flex-col justify-between gap-5 hover:border-teal hover:-translate-y-0.5 transition-all duration-state-change">
+              <div class="flex flex-col gap-3">
+                <div class="flex items-center justify-between">
+                  <span class="px-2.5 py-1 rounded-full bg-primary-container text-on-primary-container font-label text-label-sm">Track 02</span>
+                  <span class="material-symbols-outlined text-on-surface-variant group-hover:text-secondary" aria-hidden="true">support_agent</span>
+                </div>
+                <h3 class="font-headline text-title-lg text-on-surface group-hover:text-secondary" data-design-text-token="title-lg">Communication &amp; Customer Support</h3>
+                <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                  De-escalation scenarios, structured ticket responses, active listening, and bilingual workplace clarity for service and ops roles.
+                </p>
+              </div>
+              <div class="pt-4 border-t border-outline-variant/60 flex items-center justify-between font-label text-label-md text-on-surface">
+                <span>5 Applied Tasks · Demo Track</span>
+                <span class="material-symbols-outlined text-title-md text-secondary" aria-hidden="true">arrow_forward</span>
+              </div>
+            </a>
+
+            <a href="../academy/WorkplaceReadinessAcademy.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="reveal-item group bg-surface-container-lowest border border-outline-variant rounded-lg p-6 flex flex-col justify-between gap-5 hover:border-teal hover:-translate-y-0.5 transition-all duration-state-change">
+              <div class="flex flex-col gap-3">
+                <div class="flex items-center justify-between">
+                  <span class="px-2.5 py-1 rounded-full bg-lime text-on-lime font-label text-label-sm">Foundation</span>
+                  <span class="material-symbols-outlined text-on-surface-variant group-hover:text-secondary" aria-hidden="true">workspace_premium</span>
+                </div>
+                <h3 class="font-headline text-title-lg text-on-surface group-hover:text-secondary" data-design-text-token="title-lg">Workplace Readiness</h3>
+                <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                  Essential office manners, email structure, meeting etiquette, time ownership, and digital collaboration tools for every graduate.
+                </p>
+              </div>
+              <div class="pt-4 border-t border-outline-variant/60 flex items-center justify-between font-label text-label-md text-on-surface">
+                <span>8 Core Modules · Demo Track</span>
+                <span class="material-symbols-outlined text-title-md text-secondary" aria-hidden="true">arrow_forward</span>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Interactive Platform Previews (Students / Employers / Universities) -->
+      <section class="py-16 lg:py-24 bg-surface-container-lowest border-y border-outline-variant">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="max-w-2xl mb-8 reveal-item">
+            <span class="font-label text-label-md text-secondary uppercase tracking-wider">Platform Previews</span>
+            <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface mt-2">
+              One connected ecosystem for graduates, employers, and universities
+            </h2>
+          </div>
+
+          <div role="tablist" aria-label="Platform preview roles" class="inline-flex flex-wrap gap-2 p-1.5 rounded-lg bg-surface-container-low border border-outline-variant mb-8">
+            <button role="tab" id="preview-tab-student" aria-selected="true" aria-controls="preview-panel-student" onclick="switchPreviewTab(&#39;student&#39;)" class="px-4 py-2 rounded bg-primary text-on-primary font-label text-label-lg transition-colors duration-state-change">For Students</button>
+            <button role="tab" id="preview-tab-employer" aria-selected="false" aria-controls="preview-panel-employer" onclick="switchPreviewTab(&#39;employer&#39;)" class="px-4 py-2 rounded text-on-surface-variant hover:text-on-surface font-label text-label-lg transition-colors duration-state-change">For Employers</button>
+            <button role="tab" id="preview-tab-university" aria-selected="false" aria-controls="preview-panel-university" onclick="switchPreviewTab(&#39;university&#39;)" class="px-4 py-2 rounded text-on-surface-variant hover:text-on-surface font-label text-label-lg transition-colors duration-state-change">For Universities</button>
+          </div>
+
+          <div id="preview-panel-student" role="tabpanel" aria-labelledby="preview-tab-student" class="bg-surface border border-outline-variant rounded-xl p-6 lg:p-8 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+            <div class="lg:col-span-6 flex flex-col gap-4">
+              <span class="px-2.5 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label text-label-sm self-start">Student Experience · Demo Preview</span>
+              <h3 class="font-headline text-headline-md text-on-surface">Track readiness, practise interviews, and build proof of work.</h3>
+              <p class="font-body text-body-md text-on-surface-variant">
+                Graduates follow a clear readiness checklist, complete Workplace Readiness Academy modules, test themselves in the Career Confidence Lab, and apply to micro-internships with a verified portfolio.
+              </p>
+              <div class="pt-2">
+                <a href="../student-dashboard/StudentDashboard.html" class="inline-flex items-center gap-2 px-5 py-3 rounded bg-primary text-on-primary font-label text-label-lg hover:bg-midnight-navy/90">
+                  <span>Open Student Dashboard</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </a>
+              </div>
+            </div>
+            <div class="lg:col-span-6 bg-surface-container-lowest border border-outline-variant rounded-lg p-5 flex flex-col gap-4">
+              <div class="flex items-center justify-between">
+                <span class="font-headline text-title-md text-on-surface">Readiness Breakdown (Demo)</span>
+                <span class="font-mono text-mono-md text-secondary">84 / 100</span>
+              </div>
+              <div class="grid grid-cols-2 gap-3">
+                <div class="p-3 rounded bg-surface-container-low">
+                  <p class="font-label text-label-sm text-on-surface-variant">Email &amp; Etiquette</p>
+                  <p class="font-headline text-title-lg text-on-surface mt-1">Completed</p>
+                </div>
+                <div class="p-3 rounded bg-surface-container-low">
+                  <p class="font-label text-label-sm text-on-surface-variant">Mock Interviews</p>
+                  <p class="font-headline text-title-lg text-on-surface mt-1">3 Practised</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div id="preview-panel-employer" role="tabpanel" aria-labelledby="preview-tab-employer" hidden class="bg-surface border border-outline-variant rounded-xl p-6 lg:p-8 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+            <div class="lg:col-span-6 flex flex-col gap-4">
+              <span class="px-2.5 py-1 rounded-full bg-lime text-on-lime font-label text-label-sm self-start">Employer Experience · Demo Preview</span>
+              <h3 class="font-headline text-headline-md text-on-surface">Recruit Beyond the CV with verified task evidence.</h3>
+              <p class="font-body text-body-md text-on-surface-variant">
+                Filter early-career candidates by communication scores, completed micro-projects, and workplace readiness—not just university names or generic resumes.
+              </p>
+              <div class="pt-2">
+                <a href="../employer-dashboard/EmployerDashboard.html" class="inline-flex items-center gap-2 px-5 py-3 rounded bg-primary text-on-primary font-label text-label-lg hover:bg-midnight-navy/90">
+                  <span>Open Employer Dashboard</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </a>
+              </div>
+            </div>
+            <div class="lg:col-span-6 bg-surface-container-lowest border border-outline-variant rounded-lg p-5 flex flex-col gap-3">
+              <div class="flex items-center justify-between border-b border-outline-variant/60 pb-3">
+                <div class="flex items-center gap-3">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrARnLpwGf3hpsp6mDrstv_P7s5CEGp3GQnJqQU19LWKGv3ZPqzVVZ_TFOwVuMePoWCaI7kCQFBTij0BGmuCtGi5N6geA2RS_iECs1TWBcEULh3CMMnfN2zRkSUWXr35okcvzPgEGuOHSVQhQYfo_lsyB8uQU3bi_a3MF6K9w_ndMDnUy3dHWjxlGhdUOwBy_geLJSb9xQ1wF30e1RNfjAcDlmVBbp29ZasT9EUgrRIaNhW71MaOGnczdfM6bgYpBA" alt="Nusrat Jahan demo candidate" class="w-10 h-10 rounded-full object-cover" data-stitch-original-src="66ba4bab235d708f===../../images/avatar_student_nusrat.jpg">
+                  <div>
+                    <p class="font-headline text-title-md text-on-surface">Nusrat Jahan (Demo)</p>
+                    <p class="font-body text-body-sm text-on-surface-variant">Communication &amp; Support · 91% Readiness</p>
+                  </div>
+                </div>
+                <span class="px-2.5 py-1 rounded-full bg-lime text-on-lime font-label text-label-sm">Shortlisted</span>
+              </div>
+              <p class="font-body text-body-sm text-on-surface-variant">Evidence: 2 customer escalation briefs + 4.7/5 mock interview rubric.</p>
+            </div>
+          </div>
+
+          <div id="preview-panel-university" role="tabpanel" aria-labelledby="preview-tab-university" hidden class="bg-surface border border-outline-variant rounded-xl p-6 lg:p-8 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+            <div class="lg:col-span-6 flex flex-col gap-4">
+              <span class="px-2.5 py-1 rounded-full bg-primary-container text-on-primary-container font-label text-label-sm self-start">University Experience · Demo Preview</span>
+              <h3 class="font-headline text-headline-md text-on-surface">Give career development offices clear cohort skill-gap insights.</h3>
+              <p class="font-body text-body-md text-on-surface-variant">
+                Monitor graduating cohort participation, spot communication or digital-tool gaps early, and connect students with practical industry projects.
+              </p>
+              <div class="pt-2">
+                <a href="../university-dashboard/UniversityDashboard.html" class="inline-flex items-center gap-2 px-5 py-3 rounded bg-primary text-on-primary font-label text-label-lg hover:bg-midnight-navy/90">
+                  <span>Open University Dashboard</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </a>
+              </div>
+            </div>
+            <div class="lg:col-span-6 bg-surface-container-lowest border border-outline-variant rounded-lg p-5 grid grid-cols-2 gap-4">
+              <div class="p-4 rounded bg-surface-container-low">
+                <p class="font-label text-label-sm text-on-surface-variant">Cohort Readiness (Demo)</p>
+                <p class="font-headline text-headline-md text-on-surface tabular-nums mt-1">76%</p>
+              </div>
+              <div class="p-4 rounded bg-surface-container-low">
+                <p class="font-label text-label-sm text-on-surface-variant">Active Final-Year</p>
+                <p class="font-headline text-headline-md text-secondary tabular-nums mt-1">420</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Placeholder Testimonials (Clearly Labelled) -->
+      <section class="py-16 lg:py-20 bg-surface">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10 reveal-item">
+            <div>
+              <span class="font-label text-label-md text-secondary uppercase tracking-wider">Illustrative Voices</span>
+              <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface mt-2">
+                How graduates and hiring teams use KaajReady BD
+              </h2>
+            </div>
+            <span class="px-3 py-1 rounded-full bg-surface-container-low border border-outline-variant font-label text-label-sm text-on-surface-variant self-start">
+              Placeholder Testimonials · Demo Concept
+            </span>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6 items-stretch">
+            <blockquote class="reveal-item bg-surface-container-lowest border border-outline-variant rounded-lg p-6 flex flex-col justify-between gap-5">
+              <div class="flex flex-col gap-3">
+                <span class="px-2.5 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label text-label-sm self-start">Placeholder · Graduate Story</span>
+                <p class="font-body text-body-lg text-on-surface">
+                  &#34;Before practising workplace emails and mock interviews, I didn&#39;t know why my CV wasn&#39;t getting callbacks. Having real sample briefs to talk through changed how I spoke in interviews.&#34;
+                </p>
+              </div>
+              <footer class="flex items-center gap-3 pt-4 border-t border-outline-variant/60">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDjivQepyvfCWHtmJ7xbmzjKx7W-VIHUAW8naMjQLWjBknSMc0qvRF-o_Zxa1Gs0tOx8MOuBfpHTkyHqmvP-FCrrs0zQiw2QrSGYx-m47gLFv0836EVLeDCg8sewAuI3zYCiHNeDgX9lOLMB8vGPgkk12OIdE2iLQ5KH4TnXAd4O0bato_CLmrkJHzS2_Mprj5Tcq6FVT6slYZmHGGjmB3P5qbrB6Ybw0vSb1zpDMECHJ8dkklSnHIb5xrHQ3Foxw" alt="Tanvir Hasan placeholder portrait" class="w-10 h-10 rounded-full object-cover" data-stitch-original-src="54c35b2e7879a922===../../images/avatar_student_tanvir.jpg">
+                <div>
+                  <p class="font-headline text-title-md text-on-surface">Tanvir Hasan (Placeholder)</p>
+                  <p class="font-body text-body-sm text-on-surface-variant">Recent CSE Graduate · Dhaka</p>
+                </div>
+              </footer>
+            </blockquote>
+
+            <blockquote class="reveal-item bg-surface-container-lowest border border-outline-variant rounded-lg p-6 flex flex-col justify-between gap-5">
+              <div class="flex flex-col gap-3">
+                <span class="px-2.5 py-0.5 rounded-full bg-primary-container text-on-primary-container font-label text-label-sm self-start">Placeholder · HR Perspective</span>
+                <p class="font-body text-body-lg text-on-surface">
+                  &#34;Seeing how a candidate writes a client update or structures a 1-page campaign brief tells us far more than a generic two-page CV.&#34;
+                </p>
+              </div>
+              <footer class="flex items-center gap-3 pt-4 border-t border-outline-variant/60">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCg9x1wDtmetWruheWFvJR1qLTi01hKlenCW9mzGOJcEyYV9JVOmY9Noc31Y5X0Zn9pDtAFYjD8BlA-n7WcdnAw7DUudG-CePKIEvon0xO2nxgh3pLRttkk21KIc9NSLAVRxiVgzAx4RFXHfWbhaopXGyR_70xjXi8v3Agsywd31AvH8ynXjvaCD25OE89UeB35YZ4SkG-M1ri8u5A_9IU8klkuCcOfvSalHicWi3q0RQ64Fi8ZcAhLXIfh4upJNQY" alt="Farhana Rahman placeholder portrait" class="w-10 h-10 rounded-full object-cover" data-stitch-original-src="53855f342ff55d6a===../../images/avatar_employer_farhana.jpg">
+                <div>
+                  <p class="font-headline text-title-md text-on-surface">Farhana Rahman (Placeholder)</p>
+                  <p class="font-body text-body-sm text-on-surface-variant">Talent Lead · Illustrative Employer</p>
+                </div>
+              </footer>
+            </blockquote>
+          </div>
+        </div>
+      </section>
+
+      <!-- Final CTA -->
+      <section class="py-16 lg:py-20 bg-surface-container-lowest border-t border-outline-variant">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="bg-midnight-navy text-on-primary rounded-xl p-8 sm:p-12 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-8">
+            <div class="flex flex-col gap-3 max-w-xl">
+              <span class="font-label text-label-md text-lime">Don&#39;t Just Say You&#39;re Ready. Show It.</span>
+              <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-primary">
+                Ready to turn academic effort into workplace confidence?
+              </h2>
+              <p class="font-body text-body-md text-primary-container">
+                Explore the interactive student dashboard, try a mock interview scenario, or preview how employers evaluate skill evidence.
+              </p>
+            </div>
+            <div class="flex flex-wrap gap-3 shrink-0">
+              <a href="../student-dashboard/StudentDashboard.html" class="px-6 py-3.5 rounded bg-teal text-on-teal font-label text-label-lg hover:opacity-90">Start Your Career Journey</a>
+              <a href="../opportunities/Opportunities.html" class="px-6 py-3.5 rounded border border-outline-variant/40 text-on-primary font-label text-label-lg hover:bg-surface-container-lowest/10">Browse Opportunities</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Shared Footer -->
+    <footer class="bg-midnight-navy text-on-primary border-t border-outline-variant/20">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 grid grid-cols-1 md:grid-cols-12 gap-8">
+        <div class="md:col-span-5 flex flex-col gap-3">
+          <div class="flex items-center gap-2.5">
+            <svg width="28" height="28" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+              <rect width="32" height="32" rx="8" fill="#18C6B3"></rect>
+              <path d="M9 16.5L13.5 21L23 11" stroke="#101827" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path>
+            </svg>
+            <span class="font-headline text-title-lg text-on-primary">KaajReady BD</span>
+          </div>
+          <p class="font-body text-body-md text-primary-container max-w-sm">
+            From Graduate to Workplace-Ready. Bridging university learning and practical employment in Bangladesh.
+          </p>
+          <p class="font-label text-label-sm text-lime">Don&#39;t Just Say You&#39;re Ready. Show It.</p>
+        </div>
+
+        <div class="md:col-span-2 flex flex-col gap-2.5">
+          <h3 class="font-label text-label-md text-on-primary uppercase tracking-wider">Platform</h3>
+          <a href="../home/Homepage.html" class="font-body text-body-sm text-primary-container hover:text-teal">Home</a>
+          <a href="../how-it-works/HowItWorks.html" class="font-body text-body-sm text-primary-container hover:text-teal">How It Works</a>
+          <a href="../about/AboutContact.html" class="font-body text-body-sm text-primary-container hover:text-teal">About &amp; Contact</a>
+        </div>
+
+        <div class="md:col-span-3 flex flex-col gap-2.5">
+          <h3 class="font-label text-label-md text-on-primary uppercase tracking-wider">For Graduates</h3>
+          <a href="../student-dashboard/StudentDashboard.html" class="font-body text-body-sm text-primary-container hover:text-teal">Student Dashboard</a>
+          <a href="../academy/WorkplaceReadinessAcademy.html" class="font-body text-body-sm text-primary-container hover:text-teal">Workplace Readiness Academy</a>
+          <a href="../confidence-lab/CareerConfidenceLab.html" class="font-body text-body-sm text-primary-container hover:text-teal">Career Confidence Lab</a>
+          <a href="../opportunities/Opportunities.html" class="font-body text-body-sm text-primary-container hover:text-teal">Experience Bridge</a>
+        </div>
+
+        <div class="md:col-span-2 flex flex-col gap-2.5">
+          <h3 class="font-label text-label-md text-on-primary uppercase tracking-wider">For Partners</h3>
+          <a href="../employer-dashboard/EmployerDashboard.html" class="font-body text-body-sm text-primary-container hover:text-teal">Employer Dashboard</a>
+          <a href="../university-dashboard/UniversityDashboard.html" class="font-body text-body-sm text-primary-container hover:text-teal">University Dashboard</a>
+        </div>
+      </div>
+      <div class="border-t border-outline-variant/20 py-4 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-2 text-body-sm text-primary-container/80">
+        <span>KaajReady BD · Interactive Product Prototype</span>
+        <span>All profiles, metrics, and sample opportunities are clearly labelled demo data.</span>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Get Started Role Modal -->
+  <div id="get-started-modal" class="hidden fixed inset-0 z-50 bg-midnight-navy/70 flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="bg-surface-container-lowest border border-outline-variant rounded-xl max-w-lg w-full p-6 flex flex-col gap-5">
+      <div class="flex items-start justify-between gap-4">
+        <div>
+          <h2 id="modal-title" class="font-headline text-headline-sm text-on-surface">Choose Your Demo Workspace</h2>
+          <p class="font-body text-body-sm text-on-surface-variant mt-1">Explore KaajReady BD from your perspective. No login required.</p>
+        </div>
+        <button type="button" onclick="closeGetStartedModal()" aria-label="Close dialog" class="w-9 h-9 rounded border border-outline-variant flex items-center justify-center text-on-surface hover:bg-surface-container-low">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <div class="flex flex-col gap-3">
+        <a href="../student-dashboard/StudentDashboard.html" class="p-4 rounded-lg border border-outline-variant hover:border-teal flex items-center justify-between gap-3">
+          <div>
+            <p class="font-headline text-title-md text-on-surface">Student &amp; Graduate Journey</p>
+            <p class="font-body text-body-sm text-on-surface-variant">Readiness score, Academy modules, Confidence Lab &amp; portfolio</p>
+          </div>
+          <span class="material-symbols-outlined text-secondary" aria-hidden="true">arrow_forward</span>
+        </a>
+        <a href="../employer-dashboard/EmployerDashboard.html" class="p-4 rounded-lg border border-outline-variant hover:border-teal flex items-center justify-between gap-3">
+          <div>
+            <p class="font-headline text-title-md text-on-surface">Employer &amp; HR Talent View</p>
+            <p class="font-body text-body-sm text-on-surface-variant">Filter candidates by skill evidence &amp; shortlist talent</p>
+          </div>
+          <span class="material-symbols-outlined text-secondary" aria-hidden="true">arrow_forward</span>
+        </a>
+        <a href="../university-dashboard/UniversityDashboard.html" class="p-4 rounded-lg border border-outline-variant hover:border-teal flex items-center justify-between gap-3">
+          <div>
+            <p class="font-headline text-title-md text-on-surface">University Career Office</p>
+            <p class="font-body text-body-sm text-on-surface-variant">Cohort readiness analytics &amp; skill-gap insights</p>
+          </div>
+          <span class="material-symbols-outlined text-secondary" aria-hidden="true">arrow_forward</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function toggleMobileMenu() {
+      document.getElementById('mobile-nav').classList.toggle('hidden');
+    }
+    function openGetStartedModal() {
+      document.getElementById('get-started-modal').classList.remove('hidden');
+    }
+    function closeGetStartedModal() {
+      document.getElementById('get-started-modal').classList.add('hidden');
+    }
+    function switchPreviewTab(role) {
+      const roles = ['student', 'employer', 'university'];
+      roles.forEach(r => {
+        const tab = document.getElementById('preview-tab-' + r);
+        const panel = document.getElementById('preview-panel-' + r);
+        const active = r === role;
+        tab.setAttribute('aria-selected', active ? 'true' : 'false');
+        tab.className = active
+          ? 'px-4 py-2 rounded bg-primary text-on-primary font-label text-label-lg transition-colors duration-state-change'
+          : 'px-4 py-2 rounded text-on-surface-variant hover:text-on-surface font-label text-label-lg transition-colors duration-state-change';
+        if (active) panel.removeAttribute('hidden');
+        else panel.setAttribute('hidden', '');
+      });
+    }
+    (function () {
+      const items = document.querySelectorAll('.reveal-item');
+      if (!('IntersectionObserver' in window)) {
+        items.forEach(el => el.classList.add('is-visible'));
+        return;
+      }
+      const io = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            io.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.08 });
+      items.forEach(el => io.observe(el));
+      setTimeout(() => items.forEach(el => el.classList.add('is-visible')), 250);
+    })();
+  </script>
+
+
+</body></html>
